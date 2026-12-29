@@ -1,0 +1,7 @@
+body { margin: 0; padding: 2rem 1.25rem; background: #fbfaf7; color: #2c2823; font: 16px/1.6 -apple-system, system-ui, sans-serif; }
+main { max-width: 38rem; margin: 0 auto; }
+h1 { color: #c56a4a; }
+h2 { margin-top: 2rem; font-size: 1.1rem; }
+a { color: #a8543a; }
+.icon { width: 96px; height: 96px; border-radius: 22px; }
+footer { margin-top: 3rem; padding-top: 1rem; border-top: 1px solid #e7e0d6; color: #6f675c; font-size: .875rem; }
